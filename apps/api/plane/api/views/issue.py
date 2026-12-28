@@ -1185,19 +1185,22 @@ class IssueLinkListCreateAPIEndpoint(BaseAPIView):
     permission_classes = [ProjectEntityPermission]
     use_read_replica = True
 
-    def get_queryset(self):
+    def get_scoped_issue(self):
         slug = self.kwargs.get("slug")
-        issue = Issue.objects.get(
+        issue = Issue.issue_objects.select_related("project__workspace").get(
             workspace__slug=slug,
             project_id=self.kwargs.get("project_id"),
+            project__archived_at__isnull=True,
             pk=self.kwargs.get("issue_id"),
         )
         if guest_cannot_view_issue(self.request.user.id, issue, slug):
             raise Issue.DoesNotExist()
+        return issue
+
+    def get_queryset(self):
+        issue = self.get_scoped_issue()
         return (
-            IssueLink.objects.filter(workspace__slug=slug)
-            .filter(project_id=self.kwargs.get("project_id"))
-            .filter(issue_id=self.kwargs.get("issue_id"))
+            IssueLink.objects.filter(issue=issue, project=issue.project, workspace_id=issue.workspace_id)
             .filter(
                 project__project_projectmember__member=self.request.user,
                 project__project_projectmember__is_active=True,
@@ -1270,10 +1273,10 @@ class IssueLinkListCreateAPIEndpoint(BaseAPIView):
         Add a new external link to a work item with URL, title, and metadata.
         Automatically tracks link creation activity.
         """
-        Issue.objects.get(workspace__slug=slug, project_id=project_id, pk=issue_id)
+        issue = self.get_scoped_issue()
         serializer = IssueLinkCreateSerializer(data=request.data)
         if serializer.is_valid():
-            serializer.save(project_id=project_id, issue_id=issue_id)
+            serializer.save(project=issue.project, issue_id=issue.id, created_by_id=request.user.id)
             crawl_work_item_link_title.delay(serializer.instance.id, serializer.instance.url)
             link = IssueLink.objects.get(pk=serializer.instance.id)
             issue_activity.delay(

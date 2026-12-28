@@ -36,6 +36,7 @@ def _make_page(workspace, project, owner):
 
 
 @pytest.mark.contract
+@pytest.mark.usefixtures("page_live_bridge")
 class TestPageGuestViewScope:
     """create_user (session_client) is a GUEST of the project; another user
     owns a public page in it."""

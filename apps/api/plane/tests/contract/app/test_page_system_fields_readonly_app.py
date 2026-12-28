@@ -48,6 +48,7 @@ def member(db, workspace, project):
 
 @pytest.mark.contract
 @pytest.mark.django_db
+@pytest.mark.usefixtures("page_live_bridge")
 class TestPageSystemFieldsReadOnly:
     def test_partial_update_ignores_lock_and_archive_fields(self, workspace, project, page, member):
         client = APIClient()

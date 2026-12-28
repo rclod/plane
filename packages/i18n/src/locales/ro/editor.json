@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Formatare"
+  },
+  "mermaid": {
+    "title": "Diagramă Mermaid",
+    "copy": "Copiază codul",
+    "copied": "Cod copiat",
+    "hide": "Ascunde codul",
+    "edit": "Editează codul",
+    "open": "Deschide diagrama",
+    "close": "Închide diagrama",
+    "larger": "Mărește",
+    "smaller": "Micșorează",
+    "reset": "Resetează zoomul",
+    "pan": "Trage pentru a deplasa",
+    "hint": "Derulează pentru a regla zoomul"
   }
 }

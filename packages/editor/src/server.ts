@@ -6,6 +6,7 @@
 
 // Node entry: tiptap v3's default HTML codec needs a browser `window`, so swap in its happy-dom codec.
 export * from "./lib";
+export * from "./helpers/project-bundle";
 import { generateHTML, generateJSON } from "@tiptap/html/server";
 import { createDocumentCodecs } from "./helpers/document-codecs";
 

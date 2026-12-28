@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "格式設定"
+  },
+  "mermaid": {
+    "title": "Mermaid 圖表",
+    "copy": "複製原始碼",
+    "copied": "已複製原始碼",
+    "hide": "隱藏原始碼",
+    "edit": "編輯原始碼",
+    "open": "開啟圖表檢視器",
+    "close": "關閉圖表檢視器",
+    "larger": "放大",
+    "smaller": "縮小",
+    "reset": "重設縮放",
+    "pan": "拖曳以平移",
+    "hint": "捲動以縮放"
   }
 }

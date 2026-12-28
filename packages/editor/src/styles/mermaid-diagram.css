@@ -1,0 +1,112 @@
+/**
+ * Copyright (c) 2023-present Plane Software, Inc. and contributors
+ * SPDX-License-Identifier: AGPL-3.0-only
+ * See the LICENSE file for details.
+ */
+
+.mermaid-diagram {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 8px 0;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: var(--background-color-layer-3, transparent);
+  overflow-x: auto;
+}
+
+.mermaid-code-source-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.mermaid-diagram-open {
+  width: 100%;
+  padding: 24px 0 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: zoom-in;
+}
+
+.mermaid-diagram-open:focus-visible {
+  outline: 2px solid var(--border-color-accent-primary, currentColor);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.mermaid-diagram-open:disabled {
+  cursor: default;
+}
+
+.mermaid-diagram-canvas {
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.mermaid-diagram-canvas svg {
+  max-width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.mermaid-diagram-viewer-stage {
+  overscroll-behavior: contain;
+}
+
+.mermaid-diagram-viewer-svg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center;
+  transition: transform 150ms ease-out;
+}
+
+.mermaid-diagram-viewer-stage.cursor-grabbing .mermaid-diagram-viewer-svg {
+  transition: none;
+}
+
+.mermaid-diagram-viewer-svg svg {
+  display: block;
+  width: 100%;
+  max-width: min(86vw, 1440px);
+  height: 100%;
+  max-height: calc(100vh - 10rem);
+  pointer-events: none;
+}
+
+.mermaid-diagram-loading {
+  padding: 8px 0;
+  font-size: 0.75rem;
+  color: var(--text-color-tertiary, #888);
+}
+
+.mermaid-diagram-error {
+  align-items: stretch;
+  gap: 8px;
+  border: 1px solid var(--border-color-danger-strong, var(--border-color-subtle, #e5e5e5));
+}
+
+.mermaid-diagram-error-message {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--text-color-danger-primary, #d92d20);
+}
+
+.mermaid-diagram-source {
+  margin: 0;
+  font-size: 0.75rem;
+  white-space: pre-wrap;
+  color: var(--text-color-tertiary, #888);
+}

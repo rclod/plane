@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Formátovanie"
+  },
+  "mermaid": {
+    "title": "Diagram Mermaid",
+    "copy": "Kopírovať zdrojový kód",
+    "copied": "Kód skopírovaný",
+    "hide": "Skryť kód",
+    "edit": "Upraviť kód",
+    "open": "Otvoriť diagram",
+    "close": "Zavrieť diagram",
+    "larger": "Priblížiť",
+    "smaller": "Oddialiť",
+    "reset": "Obnoviť mierku",
+    "pan": "Potiahnutím posuniete",
+    "hint": "Rolovaním zmeníte mierku"
   }
 }

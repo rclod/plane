@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Formatting"
+  },
+  "mermaid": {
+    "title": "Mermaid diagram",
+    "copy": "Copy source",
+    "copied": "Source copied",
+    "hide": "Hide source",
+    "edit": "Edit source",
+    "open": "Open diagram viewer",
+    "close": "Close diagram viewer",
+    "larger": "Zoom in",
+    "smaller": "Zoom out",
+    "reset": "Reset zoom",
+    "pan": "Drag to pan",
+    "hint": "Scroll to zoom"
   }
 }

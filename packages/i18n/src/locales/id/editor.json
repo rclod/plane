@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Pemformatan"
+  },
+  "mermaid": {
+    "title": "Diagram Mermaid",
+    "copy": "Salin kode sumber",
+    "copied": "Kode sumber disalin",
+    "hide": "Sembunyikan kode sumber",
+    "edit": "Edit kode sumber",
+    "open": "Buka penampil diagram",
+    "close": "Tutup penampil diagram",
+    "larger": "Perbesar",
+    "smaller": "Perkecil",
+    "reset": "Atur ulang zoom",
+    "pan": "Seret untuk menggeser",
+    "hint": "Gulir untuk memperbesar atau memperkecil"
   }
 }

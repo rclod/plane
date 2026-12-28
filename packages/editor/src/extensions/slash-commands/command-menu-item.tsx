@@ -13,6 +13,7 @@ import {
 } from "@makeplane/propel/elements/suggestion-menu";
 // types
 import type { ISlashCommandItem } from "@/types";
+import { useTranslation } from "@plane/i18n";
 
 type Props = {
   isSelected: boolean;
@@ -53,6 +54,8 @@ const highlightMatch = (text: string, query: string): React.ReactNode => {
 
 export function CommandMenuItem(props: Props) {
   const { isSelected, item, itemIndex, onClick, onMouseEnter, sectionIndex, query } = props;
+  const { t } = useTranslation();
+  const title = item.commandKey === "diagram" ? t("mermaid.title") : item.title;
 
   return (
     <SuggestionMenuItem
@@ -77,7 +80,7 @@ export function CommandMenuItem(props: Props) {
           item.icon
         )}
       </SuggestionMenuItemIcon>
-      <SuggestionMenuItemTitle>{query ? highlightMatch(item.title, query) : item.title}</SuggestionMenuItemTitle>
+      <SuggestionMenuItemTitle>{query ? highlightMatch(title, query) : title}</SuggestionMenuItemTitle>
       {item.badge && <SuggestionMenuItemTrailing>{item.badge}</SuggestionMenuItemTrailing>}
     </SuggestionMenuItem>
   );

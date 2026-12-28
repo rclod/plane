@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Biçimlendirme"
+  },
+  "mermaid": {
+    "title": "Mermaid diyagramı",
+    "copy": "Kaynak kodu kopyala",
+    "copied": "Kaynak kod kopyalandı",
+    "hide": "Kaynak kodu gizle",
+    "edit": "Kaynak kodu düzenle",
+    "open": "Diyagramı aç",
+    "close": "Diyagramı kapat",
+    "larger": "Yakınlaştır",
+    "smaller": "Uzaklaştır",
+    "reset": "Yakınlaştırmayı sıfırla",
+    "pan": "Taşımak için sürükleyin",
+    "hint": "Yakınlaştırmak için kaydırın"
   }
 }

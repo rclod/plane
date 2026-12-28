@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Định dạng"
+  },
+  "mermaid": {
+    "title": "Sơ đồ Mermaid",
+    "copy": "Sao chép mã nguồn",
+    "copied": "Đã sao chép mã nguồn",
+    "hide": "Ẩn mã nguồn",
+    "edit": "Chỉnh sửa mã nguồn",
+    "open": "Mở trình xem sơ đồ",
+    "close": "Đóng trình xem sơ đồ",
+    "larger": "Phóng to",
+    "smaller": "Thu nhỏ",
+    "reset": "Đặt lại mức thu phóng",
+    "pan": "Kéo để di chuyển",
+    "hint": "Cuộn để thu phóng"
   }
 }

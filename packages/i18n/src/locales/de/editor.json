@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Formatierung"
+  },
+  "mermaid": {
+    "title": "Mermaid-Diagramm",
+    "copy": "Quelltext kopieren",
+    "copied": "Quelltext kopiert",
+    "hide": "Quelltext ausblenden",
+    "edit": "Quelltext bearbeiten",
+    "open": "Diagramm öffnen",
+    "close": "Diagramm schließen",
+    "larger": "Vergrößern",
+    "smaller": "Verkleinern",
+    "reset": "Zoom zurücksetzen",
+    "pan": "Zum Verschieben ziehen",
+    "hint": "Zum Zoomen scrollen"
   }
 }

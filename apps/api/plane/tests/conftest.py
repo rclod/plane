@@ -2,6 +2,8 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
+import os
+
 import pytest
 from rest_framework.test import APIClient
 from pytest_django.fixtures import django_db_setup
@@ -11,6 +13,27 @@ from plane.tests.conftest_external import mock_celery, mock_redis  # noqa: F401
 
 from plane.db.models import User, Workspace, WorkspaceMember
 from plane.db.models.api import APIToken
+
+
+@pytest.fixture
+def page_live_bridge(monkeypatch):
+    """Keep API-only contracts independent of Live. The cross-service suite
+    repeats the same contracts against the real editor and Redis.
+    """
+    if os.environ.get("PLANE_RUN_DJANGO_CONTENT_TESTS") == "1":
+        return
+
+    from plane.utils import page_content
+
+    def prepare(page_id, *, persisted_binary, previous_html, replacement_html=None, **kwargs):
+        return {
+            "description_binary": persisted_binary or b"synthetic-document",
+            "description_html": previous_html if replacement_html is None else replacement_html,
+            "description_json": {"type": "doc", "content": []},
+        }
+
+    monkeypatch.setattr(page_content, "prepare_pat", prepare)
+    monkeypatch.setattr(page_content, "publish_pat", lambda page_id, binary: None)
 
 
 @pytest.fixture(scope="session")

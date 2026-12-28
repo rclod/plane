@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "서식"
+  },
+  "mermaid": {
+    "title": "Mermaid 다이어그램",
+    "copy": "소스 복사",
+    "copied": "소스 복사됨",
+    "hide": "소스 숨기기",
+    "edit": "소스 편집",
+    "open": "다이어그램 열기",
+    "close": "다이어그램 닫기",
+    "larger": "확대",
+    "smaller": "축소",
+    "reset": "확대/축소 초기화",
+    "pan": "드래그하여 이동",
+    "hint": "스크롤하여 확대/축소"
   }
 }

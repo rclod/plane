@@ -43,6 +43,7 @@ def project(db, workspace, create_user):
 
 @pytest.mark.contract
 @pytest.mark.django_db
+@pytest.mark.usefixtures("page_live_bridge")
 class TestPageParentArchiveScope:
     def test_member_cannot_reparent_foreign_page_to_archive_it(self, workspace, project):
         attacker = _user(workspace, project, 15)

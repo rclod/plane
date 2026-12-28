@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "書式"
+  },
+  "mermaid": {
+    "title": "Mermaid 図",
+    "copy": "ソースをコピー",
+    "copied": "ソースをコピーしました",
+    "hide": "ソースを非表示",
+    "edit": "ソースを編集",
+    "open": "図を開く",
+    "close": "図を閉じる",
+    "larger": "拡大",
+    "smaller": "縮小",
+    "reset": "ズームをリセット",
+    "pan": "ドラッグで移動",
+    "hint": "スクロールで拡大・縮小"
   }
 }

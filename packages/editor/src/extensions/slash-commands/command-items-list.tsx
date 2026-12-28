@@ -4,6 +4,7 @@
  * See the LICENSE file for details.
  */
 
+import { Workflow } from "lucide-react";
 import {
   ChatOutline,
   CodeOutline,
@@ -180,6 +181,17 @@ export const getSlashCommandFilteredSections =
             command: ({ editor, range }) => editor.chain().focus().deleteRange(range).toggleCodeBlock().run(),
           },
           {
+            commandKey: "diagram",
+            key: "diagram",
+            // i18n-ignore: Mermaid is the language name used for searching.
+            title: "Mermaid",
+            description: "",
+            searchTerms: ["diagram", "mermaid", "chart", "flowchart", "graph"],
+            icon: <Workflow className="size-3.5" />,
+            command: ({ editor, range }) =>
+              editor.chain().focus().deleteRange(range).toggleCodeBlock({ language: "mermaid" }).run(),
+          },
+          {
             commandKey: "callout",
             key: "callout",
             title: "Callout",
@@ -319,7 +331,8 @@ export const getSlashCommandFilteredSections =
     });
 
     const filteredSlashSections = SLASH_COMMAND_SECTIONS.map((section) => ({
-      ...section,
+      key: section.key,
+      title: section.title,
       items: section.items.filter((item) => {
         if (typeof query !== "string") return;
 

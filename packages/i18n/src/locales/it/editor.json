@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Formattazione"
+  },
+  "mermaid": {
+    "title": "Diagramma Mermaid",
+    "copy": "Copia codice",
+    "copied": "Codice copiato",
+    "hide": "Nascondi codice",
+    "edit": "Modifica codice",
+    "open": "Apri diagramma",
+    "close": "Chiudi diagramma",
+    "larger": "Ingrandisci",
+    "smaller": "Riduci",
+    "reset": "Reimposta zoom",
+    "pan": "Trascina per spostare",
+    "hint": "Scorri per regolare lo zoom"
   }
 }

@@ -64,5 +64,19 @@
   },
   "formatting_toolbar": {
     "label": "Opmaak"
+  },
+  "mermaid": {
+    "title": "Mermaid-diagram",
+    "copy": "Broncode kopiëren",
+    "copied": "Broncode gekopieerd",
+    "hide": "Broncode verbergen",
+    "edit": "Broncode bewerken",
+    "open": "Diagram openen",
+    "close": "Diagram sluiten",
+    "larger": "Inzoomen",
+    "smaller": "Uitzoomen",
+    "reset": "Zoom herstellen",
+    "pan": "Sleep om te verplaatsen",
+    "hint": "Scrol om te zoomen"
   }
 }
